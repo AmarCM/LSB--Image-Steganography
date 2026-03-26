@@ -1,0 +1,17 @@
+# Compiled output
+*.o
+encode
+decode
+stego
+a.out
+
+# VS Code
+.vscode/
+
+# Generated stego images (large binary files)
+stego.bmp
+stego_img.bmp
+
+# OS files
+.DS_Store
+Thumbs.db
